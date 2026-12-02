@@ -6,4 +6,6 @@ The editable articles live in `content/posts`. Shared page structure and home/gu
 
 This is a local editorial and visual preview. Pages deliberately include `noindex` until publication. Fonts use local system fallbacks; final typography remains to be chosen. No visitor data is collected, no download form is simulated, and no checkout is connected.
 
-For the proposed Cloudflare Pages deployment, use the repository root, build command `python3 site/build.py`, and output directory `site/dist`. Before publishing, finalize the domain, remove preview indexing restrictions, add canonical URLs and a sitemap, review the content, and test in a browser. Signup/delivery and checkout follow the guide milestone.
+Deployment uses Cloudflare Workers Builds connected to GitHub. In Settings > Build, use the repository root, build command `python3 site/build.py`, and deploy command `npx wrangler deploy`. The root `wrangler.json` declares the Worker name and asset directory. Its compatibility date uses the date suggested by the deployment runtime. The previous deploy command `npx wrangler deploy --assets ./site/dist` also works with this configuration.
+
+Cloudflare serves the site at its assigned `workers.dev` address; a purchased domain can come later. Before enabling search indexing, set the canonical address, remove preview indexing restrictions, add a sitemap, review the content, and test in a browser. Signup/delivery and checkout follow the guide milestone.

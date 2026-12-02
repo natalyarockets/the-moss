@@ -18,11 +18,11 @@ Build a small, credible home for The Moss, then spend the bulk of the effort on 
 
 ## Proposed technical direction
 
-Store source in GitHub and deploy the small static website to Cloudflare Pages. This matches the founder's existing experience. Keep articles in editable files and use one shared page design. Choose the lightest implementation that supports these needs; no custom CMS, accounts, or membership product for launch.
+Store source in GitHub and deploy the small static website through Cloudflare Workers Builds. The repository is natalyarockets/the-moss and the Cloudflare Worker is the-moss. Keep articles in editable files and use one shared page design; no custom CMS, accounts, or membership product for launch.
 
-Cloudflare supports [GitHub integration](https://developers.cloudflare.com/pages/configuration/git-integration/). GitHub Pages' [usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) restrict hosting an online business, making it unsuitable for the intended paid-guide business.
+Cloudflare recommends Workers Builds for new Git-connected projects in its [current setup guidance](https://developers.cloudflare.com/pages/get-started/git-integration/). Use the [Workers build settings](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and the committed wrangler.json for deployment. GitHub Pages' [usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) restrict hosting an online business, making it unsuitable for the intended paid-guide business.
 
-Hosting remains a recommendation, not a deployed service. Domain selection need not block local design and content.
+GitHub and Cloudflare are connected. The remote build succeeded; deployment is awaiting the Wrangler configuration fix. Start on the assigned workers.dev address. A purchased domain is deferred.
 
 ## Milestone one   Website and credibility
 
